@@ -1,6 +1,6 @@
 # 🤖 npm-chess
 
-[![CI](https://github.com/RumenDamyanov/npm-chess/actions/workflows/ci.yml/badge.svg)](https://github.com/RumenDamyanov/npm-chess/actions)
+[![CI](https://github.com/RumenDamyanov/npm-chess/actions/workflows/ci.yml/badge.svg)](https://github.com/RumenDamyanov/npm-chess/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/RumenDamyanov/npm-chess/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/RumenDamyanov/npm-chess/actions/workflows/github-code-scanning/codeql)
 [![Dependabot](https://github.com/RumenDamyanov/npm-chess/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/RumenDamyanov/npm-chess/actions/workflows/dependabot/dependabot-updates)
 [![codecov](https://codecov.io/gh/RumenDamyanov/npm-chess/branch/master/graph/badge.svg)](https://codecov.io/gh/RumenDamyanov/npm-chess)
@@ -16,7 +16,7 @@ This is the TypeScript/JavaScript implementation of our multi-language chess eng
 - 🐹 [go-chess](https://github.com/RumenDamyanov/go-chess) - Go implementation
 - 🎨 [js-chess](https://github.com/RumenDamyanov/js-chess) - Frontend showcase examples
 
-All implementations share the same API design and features, making it easy to switch between languages or maintain consistency across polyglot projects.
+These are separate chess projects. Check each repository for the methods it currently exposes.
 
 ## ✨ Features
 
@@ -705,7 +705,12 @@ npm run test:coverage
 
 # Run tests in watch mode
 npm run test:watch
+
+# Lint, format check, type check, and tests
+npm run quality
 ```
+
+`npm run quality` runs ESLint, the Prettier check, the type check, and the tests. Guides live in the [wiki](https://github.com/RumenDamyanov/npm-chess/wiki).
 
 ### Test Structure
 
@@ -811,6 +816,9 @@ npm install
 
 # Run tests
 npm test
+
+# Lint, format check, type check, and tests
+npm run quality
 
 # Build the project
 npm run build

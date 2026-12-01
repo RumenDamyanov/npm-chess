@@ -39,8 +39,9 @@ Thumbs.db
 .DS_Store
 *~
 
-# AI tools
+# AI tools and editor state
 .ai/
+.cursor/
 
 # Wiki source (used for GitHub wiki generation)
 wiki/
